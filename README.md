@@ -1,3 +1,11 @@
-# InsightswithKari
-A creative analyst who's passionate about improving our community's mental health by leavering data to make a positive impact
-My passion is bringing awaareness, providing support and creating better solutions to anyone strugging with mental health by creating data driven solutions
+# Insights with Kari
+
+Aspiring creative healthcare data analyst passionate about using data to improve mental health awareness, patient support, and community outcomes.
+
+Currently building projects focused on:
+- Mental health analytics
+- Behavioral health trends
+- Excel & SQL data analysis
+- Data-driven healthcare insights
+
+My goal is to conncect healthcare experience with analytics skills to create meaningful, data-informed solutions that support individuals, families, and communities.
